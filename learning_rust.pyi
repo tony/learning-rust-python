@@ -1,0 +1,3 @@
+from typing import SupportsIndex
+
+def add(left: SupportsIndex, right: SupportsIndex) -> int: ...
